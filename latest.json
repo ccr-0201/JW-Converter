@@ -1,6 +1,6 @@
 {
-  "version": "0.1.11",
-  "file": "CadConverter-Setup-0.1.11.exe",
-  "sha256": "2638f95f903fdfdae699f69469095c5c2509da9698e94fd7e0c82943898b7bb3",
-  "notes": "Đo và dim góc, bán kính, đường kính; Esc lần hai thoát lệnh đo/dim."
+  "version": "0.1.12",
+  "file": "CadConverter-Setup-0.1.12.exe",
+  "sha256": "1d4fd5ee1013ed89723b8e8ca67a3fe68ae59d3f8e15c0622548a6d25d947f4f",
+  "notes": "Cao chữ dim: thêm 1.5 mm và gõ được số; đo và dim góc, bán kính, đường kính; Esc lần hai thoát lệnh."
 }
