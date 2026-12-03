@@ -5,7 +5,7 @@ DWG・DXF・JWW 図面の表示と変換、PDF 印刷、計測と寸法追加。
 
 ## Tải về / ダウンロード
 
-[CadConverter-Setup-0.1.7.exe](https://raw.githubusercontent.com/ccr-0201/JW-Converter/main/CadConverter-Setup-0.1.7.exe)
+[CadConverter-Setup-0.1.8.exe](https://raw.githubusercontent.com/ccr-0201/JW-Converter/main/CadConverter-Setup-0.1.8.exe)
 
 - Bước đầu tiên của bộ cài là chọn ngôn ngữ (Tiếng Việt / 日本語); chương trình cũng dùng ngôn ngữ này. / インストーラーの最初に言語を選択します。プログラムの表示言語にもなります。
 - Không cần tài khoản GitHub, không cần quyền quản trị. / GitHub アカウントや管理者権限は不要です。

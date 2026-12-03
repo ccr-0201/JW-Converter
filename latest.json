@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
-  "file": "CadConverter-Setup-0.1.7.exe",
-  "sha256": "292a78eb11aedc28ebfb47129738c818ea12f6c262bce880e9bd09ff03ebe41d",
-  "notes": "Bộ cài chọn tiếng Việt/tiếng Nhật (cũng là ngôn ngữ chương trình); nút Xóa set trong Layer Setting."
+  "version": "0.1.8",
+  "file": "CadConverter-Setup-0.1.8.exe",
+  "sha256": "fb5c4694f44b8057b24bacb041f81102289772d0a803f2855094a5829de6e481",
+  "notes": "Chống văng khi thao tác trên file nặng/có xref; ghi log lỗi vào %APPDATA%\\CadConverter\\logs."
 }
