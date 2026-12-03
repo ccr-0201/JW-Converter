@@ -1,6 +1,6 @@
 {
-  "version": "0.1.10",
-  "file": "CadConverter-Setup-0.1.10.exe",
-  "sha256": "03835390afcb213d5efdc32efef5e9bd8d02915c93f77215364cdf1994489d5a",
-  "notes": "Bắt điểm đủ kiểu như AutoCAD (F3), chọn đối tượng xem layer, nút layer như file gốc, kiểu dim lấy từ file."
+  "version": "0.1.11",
+  "file": "CadConverter-Setup-0.1.11.exe",
+  "sha256": "2638f95f903fdfdae699f69469095c5c2509da9698e94fd7e0c82943898b7bb3",
+  "notes": "Đo và dim góc, bán kính, đường kính; Esc lần hai thoát lệnh đo/dim."
 }
