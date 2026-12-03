@@ -1,6 +1,6 @@
 {
-  "version": "0.1.9",
-  "file": "CadConverter-Setup-0.1.9.exe",
-  "sha256": "ac8d319c54adf1aa3175bb9038cda26ab4e64ea5c66228c42801b09b5e8d2ed8",
-  "notes": "Nút Xóa bảng trong bảng in; chống văng và ghi log lỗi."
+  "version": "0.1.10",
+  "file": "CadConverter-Setup-0.1.10.exe",
+  "sha256": "03835390afcb213d5efdc32efef5e9bd8d02915c93f77215364cdf1994489d5a",
+  "notes": "Bắt điểm đủ kiểu như AutoCAD (F3), chọn đối tượng xem layer, nút layer như file gốc, kiểu dim lấy từ file."
 }
