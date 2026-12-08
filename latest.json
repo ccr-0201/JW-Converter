@@ -1,6 +1,6 @@
 {
-  "version": "0.1.16",
-  "file": "CadConverter-Setup-0.1.16.exe",
-  "sha256": "ef2e072890a9b5b833184ad95520e3a1965c75e20f5f67fdc0fe60c44dfcb59d",
-  "notes": "Đọc báo cáo sai khác khi mở file"
+  "version": "0.1.17",
+  "file": "CadConverter-Setup-0.1.17.exe",
+  "sha256": "9e229ef1052da59e3d70e0a34913bea1066b86fb77e9d697b1729a7b39615111",
+  "notes": "Đọc hatch biên tròn và spline fit point; nút Báo cáo mở bảng báo cáo"
 }
