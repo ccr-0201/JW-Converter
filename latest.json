@@ -1,6 +1,6 @@
 {
-  "version": "0.1.14",
-  "file": "CadConverter-Setup-0.1.14.exe",
-  "sha256": "456ed4f1247ace8073539ffd4830357dfe0aced843e48fc978d34e9ef1b5b489",
-  "notes": "Sửa hatch đặc xuất JWW thành các tam giác, nay tô kín vùng hatch."
+  "version": "0.1.15",
+  "file": "CadConverter-Setup-0.1.15.exe",
+  "sha256": "c3bce61566925a726ca0c52934e6828402ff09838f14a91948cf1f29611a2cf0",
+  "notes": "Lưu báo cáo sai khác cạnh file JWW"
 }
