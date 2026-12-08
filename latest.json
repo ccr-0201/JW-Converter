@@ -1,6 +1,6 @@
 {
-  "version": "0.1.15",
-  "file": "CadConverter-Setup-0.1.15.exe",
-  "sha256": "c3bce61566925a726ca0c52934e6828402ff09838f14a91948cf1f29611a2cf0",
-  "notes": "Lưu báo cáo sai khác cạnh file JWW"
+  "version": "0.1.16",
+  "file": "CadConverter-Setup-0.1.16.exe",
+  "sha256": "ef2e072890a9b5b833184ad95520e3a1965c75e20f5f67fdc0fe60c44dfcb59d",
+  "notes": "Đọc báo cáo sai khác khi mở file"
 }
