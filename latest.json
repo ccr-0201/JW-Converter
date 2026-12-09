@@ -1,7 +1,7 @@
 {
-  "version": "0.1.19",
-  "file": "CadConverter-Setup-0.1.19.exe",
-  "sha256": "6f166d4a892a3124f356406f54dcdf8f6548139375cecf93be0c2b114b477ac6",
-  "notes": "Bảng in: chọn vùng in (chưa chọn thì in toàn bộ), tỷ lệ gõ tùy ý",
-  "signature": "MEUCIGexIZv0Xo47q71ViQxDZ2V7KuwbcQ5Jty0W/KuEMPQbAiEA4wKTvsQGaQTmwSYu+o1gZ/OoDP2gJwduzaoJPR9yiKA="
+  "version": "0.1.20",
+  "file": "CadConverter-Setup-0.1.20.exe",
+  "sha256": "daf10b99cb34c423a0e6c2d4fca1d06e733ab2bd0ac1a87c6d0c1f06c0b83f49",
+  "notes": "Chọn vùng xuất: chưa chọn vùng thì xuất toàn bộ",
+  "signature": "MEUCIC/VsqHPfKA+gZ/w8YyPFYnrbFGR3pf8FXX0LcUzpxKXAiEAzGIUIC4vJbJHC6n3tWMpRn59EnWTwj1HxrYlULcdgMk="
 }
