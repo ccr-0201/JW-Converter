@@ -1,7 +1,7 @@
 {
-  "version": "0.1.25",
-  "file": "CadConverter-Setup-0.1.25.exe",
-  "sha256": "fb796165dc9fa4d0c91bc88872434f1bdd23baadaa56be843c26cecd75966b6a",
-  "notes": "Sửa chữ MTEXT bị rộng (theo hệ số rộng của text style)",
-  "signature": "MEQCIHKexwUS4BOCPrpXNBXNq9oBMb5+iizDCeknQisFG06DAiArFOoN0CjO6UtPIH3nyPx0cu2ogqTIDkq1+TWCtmocow=="
+  "version": "0.1.26",
+  "file": "CadConverter-Setup-0.1.26.exe",
+  "sha256": "1c8aaadb0f413570f228c53688b0ff769167d14edb21cc3787b984eb8cb13171",
+  "notes": "Cỡ chữ khớp AutoCAD (chiều cao chữ H thật); MTEXT theo hệ số rộng của text style",
+  "signature": "MEYCIQDIhXaLFobiD68+X7OtKz0duWD86TG6IiO7KmSlZBaM7wIhAJZs+de2xnUN4GIKq1SWuflD+6NRG1LnMUmYIdgn7Okj"
 }
