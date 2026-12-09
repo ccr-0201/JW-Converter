@@ -1,7 +1,7 @@
 {
-  "version": "0.1.24",
-  "file": "CadConverter-Setup-0.1.24.exe",
-  "sha256": "be406d30717adde77d4db16210f3f395d8fa607d114fa2066285551dec6cf165",
-  "notes": "Đọc và xuất ảnh chèn trong file; di chuyển chữ, xem cỡ chữ, ẩn/hiện đối tượng",
-  "signature": "MEYCIQDtDq+FsfLpjNvrTIoIUx686wg7SYf/imzyAg1fX0ZtUgIhAI59MTgZpn4L285zQxvZDWC7B817SCCXjLEd+/Vs37ci"
+  "version": "0.1.25",
+  "file": "CadConverter-Setup-0.1.25.exe",
+  "sha256": "fb796165dc9fa4d0c91bc88872434f1bdd23baadaa56be843c26cecd75966b6a",
+  "notes": "Sửa chữ MTEXT bị rộng (theo hệ số rộng của text style)",
+  "signature": "MEQCIHKexwUS4BOCPrpXNBXNq9oBMb5+iizDCeknQisFG06DAiArFOoN0CjO6UtPIH3nyPx0cu2ogqTIDkq1+TWCtmocow=="
 }
