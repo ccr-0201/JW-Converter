@@ -1,7 +1,7 @@
 {
-  "version": "0.1.21",
-  "file": "CadConverter-Setup-0.1.21.exe",
-  "sha256": "ecb44bfb06c3166d8e3a5009852e1555d0012741ea033047dfa601dcce294062",
-  "notes": "Chấm đầu dim xuất JWW thành 実点",
-  "signature": "MEYCIQCust7q+ye1FnyANs3x3dbRIqS6+pjFdYmaa5tyWqd85wIhAJoGUYAfJ3RKllLp0+5dQVstJHFJJnBioqhQ82xq9CcW"
+  "version": "0.1.24",
+  "file": "CadConverter-Setup-0.1.24.exe",
+  "sha256": "be406d30717adde77d4db16210f3f395d8fa607d114fa2066285551dec6cf165",
+  "notes": "Đọc và xuất ảnh chèn trong file; di chuyển chữ, xem cỡ chữ, ẩn/hiện đối tượng",
+  "signature": "MEYCIQDtDq+FsfLpjNvrTIoIUx686wg7SYf/imzyAg1fX0ZtUgIhAI59MTgZpn4L285zQxvZDWC7B817SCCXjLEd+/Vs37ci"
 }
