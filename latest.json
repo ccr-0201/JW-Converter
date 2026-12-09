@@ -1,7 +1,7 @@
 {
-  "version": "0.1.28",
-  "file": "CadConverter-Setup-0.1.28.exe",
-  "sha256": "d5836234e5287eaf0ebb900b577ce9d1448db8095e9a957cb764a7c255102b4b",
-  "notes": "Cỡ chữ JWW theo hệ số AutoCAD : Jw_cad (chữ không còn co nhỏ trong Jw_cad); ảnh chèn in PDF nét, đúng từng điểm ảnh",
-  "signature": "MEYCIQCpLmwWXT985WDREAFrzfTtaC/fdkg/fnCulurf9uOPeQIhAM7dX1qETHHRezunVx4ykSjG5Wj8r8/FBRhpD+ru9jNq"
+  "version": "0.1.29",
+  "file": "CadConverter-Setup-0.1.29.exe",
+  "sha256": "de3e69b4126777bb3ace31a866abfb11ce049f44e5deb00edd78936a804e405b",
+  "notes": "Cỡ chữ JWW mặc định 1:1 (không nhân); chọn Mọi chữ / Chỉ chữ trên Layout / Chữ đang chọn để nhân hệ số AutoCAD : Jw_cad",
+  "signature": "MEUCIBJO8TDv6hK9f5R/Oh2CnTcEH4Qkol0utAD3Y9MTrzk2AiEA4wiTgsPFP8/sM+vnlV6tHykbXyVfO5xnetBbfrunmj4="
 }
