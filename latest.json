@@ -1,7 +1,7 @@
 {
-  "version": "0.1.29",
-  "file": "CadConverter-Setup-0.1.29.exe",
-  "sha256": "de3e69b4126777bb3ace31a866abfb11ce049f44e5deb00edd78936a804e405b",
-  "notes": "Cỡ chữ JWW mặc định 1:1 (không nhân); chọn Mọi chữ / Chỉ chữ trên Layout / Chữ đang chọn để nhân hệ số AutoCAD : Jw_cad",
-  "signature": "MEUCIBJO8TDv6hK9f5R/Oh2CnTcEH4Qkol0utAD3Y9MTrzk2AiEA4wiTgsPFP8/sM+vnlV6tHykbXyVfO5xnetBbfrunmj4="
+  "version": "0.1.32",
+  "file": "CadConverter-Setup-0.1.32.exe",
+  "sha256": "01737adbe3adcf4f89b3236bd3fc6e6557fc7663b0fedbd1a97d4bfc123a69e0",
+  "notes": "Ortho F8 (ngang/dọc), gõ khoảng cách hoặc ΔX,ΔY khi đo, dim, di chuyển chữ; điểm nhấp đúng dấu bắt; xem trước trang in phóng/thu, kéo",
+  "signature": "MEQCIAXju76RVBnkQTCjYybYYRu8VYhUxukJ6gOjDoHhJCsZAiAp19YjN8HY31Mdio4NzVVzjUjh3nhcoOcJDoQS9JF4Yg=="
 }
