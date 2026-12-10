@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0.3",
-  "file": "CadConverter-Setup-0.2.0.3.exe",
-  "sha256": "041d0c2634d4a5a451384da42e338c9bc940ec2882be9f5496f7519557244f42",
-  "notes": "In PDF: hatch/solid màu true color trắng (255,255,255) in trắng như AutoCAD, che nét bên dưới (block cửa sổ không còn thành khối đen)",
-  "signature": "MEUCIA/IipuqrCZWYTl52lu69yZSnxyigTubc0M61TPNmSNoAiEArph5cX3dr2C+4SuyUPMKeAPjfWxE+idlVOBc0lP7yys="
+  "version": "0.2.0.4",
+  "file": "CadConverter-Setup-0.2.0.4.exe",
+  "sha256": "c4885271e891fc81c0c9f48e241181d0774ba25c4ecc6d9dcd5cbcaa9bcc099b",
+  "notes": "Lưu thành DWG/DXF/JWW: chọn một hay nhiều vùng xuất ở Model và Layout; mỗi vùng một file (tùy chọn).",
+  "signature": "MEQCIDCforHWHzzatCdK0iR6hddqGdHwLO8sFtZjEmfkGsOCAiBUGagE5BMeowEcjYX2WIBvNCQ7Cmc7RVk4iUynriCLtA=="
 }
