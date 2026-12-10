@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0.5",
-  "file": "CadConverter-Setup-0.2.0.5.exe",
-  "sha256": "955bd375b43d0efa91907a65cf8dc3125290cffd507ed92fe02f75f99ad3dc68",
-  "notes": "Vùng xuất: vùng chọn trên ribbon được dùng ngay khi Lưu thành; mỗi vùng một file cho các tờ kề nhau",
-  "signature": "MEYCIQCsR7ENaJR652zwknOGtpJaen4dcAqBnKdTonGz8NUajwIhAMBmGTEyDIWLwLhZ6Bi2n1NX6eddxePl7GFCO9fBA+L8"
+  "version": "0.2.0.7",
+  "file": "CadConverter-Setup-0.2.0.7.exe",
+  "sha256": "4b101be8803f035a03c0d294ee5bca9ee70015c629baf98dd508dc158a3269f3",
+  "notes": "Ribbon sắp xếp theo AutoCAD (Trang chủ: Sửa, Chú thích, Layer; Chú thích; Xem; Quản lý; Xuất); khung Wipeout mặc định tắt",
+  "signature": "MEQCIBv9kFrNBFDy1UwWFk5JJ6GH2G/FJxVgdzaKYvHvSC8dAiA0ap9yQi18SQNawKKQAY75f+klU1VWt1WrYchTP656SQ=="
 }
