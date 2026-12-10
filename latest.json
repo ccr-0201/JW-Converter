@@ -1,7 +1,7 @@
 {
-  "version": "0.1.33",
-  "file": "CadConverter-Setup-0.1.33.exe",
-  "sha256": "dac3e17f3331e97f30bc02fbaf6be96458cc20ae1e6fad8df1c75db024695ad2",
-  "notes": "Nét dày in PDF gặp nhau ở góc không còn bị tách; tự cập nhật không còn lỗi file đang bị khóa",
-  "signature": "MEQCIFl0queiiP+lVHLruL42JipnxZwTirA/nIrlMYnWbzjIAiBxn+2MMD5aVWBE/AtUDgYa49uD/hd9GQZ2TAuht+ixIg=="
+  "version": "0.1.37",
+  "file": "CadConverter-Setup-0.1.37.exe",
+  "sha256": "4b923a98aa4506f289e4b57cc7c0fe075fabf73e3bfa72e3062ec10c4365d74b",
+  "notes": "Kéo thả file, file gần đây; in nhiều Layout ra một PDF; chuyển đổi hàng loạt; đo diện tích, chu vi (m², 坪, 畳); sửa nội dung chữ",
+  "signature": "MEUCIGqv5Dxqk3LcgB9tJv7wdlbB2LnvqlT+ig4woL+X8pTeAiEA57rCxgk/e4RGcTQy5tzIDkOCocARBZ2/9YgleQi4Kbg="
 }
