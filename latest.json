@@ -1,7 +1,7 @@
 {
-  "version": "0.1.32",
-  "file": "CadConverter-Setup-0.1.32.exe",
-  "sha256": "01737adbe3adcf4f89b3236bd3fc6e6557fc7663b0fedbd1a97d4bfc123a69e0",
-  "notes": "Ortho F8 (ngang/dọc), gõ khoảng cách hoặc ΔX,ΔY khi đo, dim, di chuyển chữ; điểm nhấp đúng dấu bắt; xem trước trang in phóng/thu, kéo",
-  "signature": "MEQCIAXju76RVBnkQTCjYybYYRu8VYhUxukJ6gOjDoHhJCsZAiAp19YjN8HY31Mdio4NzVVzjUjh3nhcoOcJDoQS9JF4Yg=="
+  "version": "0.1.33",
+  "file": "CadConverter-Setup-0.1.33.exe",
+  "sha256": "dac3e17f3331e97f30bc02fbaf6be96458cc20ae1e6fad8df1c75db024695ad2",
+  "notes": "Nét dày in PDF gặp nhau ở góc không còn bị tách; tự cập nhật không còn lỗi file đang bị khóa",
+  "signature": "MEQCIFl0queiiP+lVHLruL42JipnxZwTirA/nIrlMYnWbzjIAiBxn+2MMD5aVWBE/AtUDgYa49uD/hd9GQZ2TAuht+ixIg=="
 }
