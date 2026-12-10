@@ -1,7 +1,7 @@
 {
-  "version": "0.1.38",
-  "file": "CadConverter-Setup-0.1.38.exe",
-  "sha256": "a168aafda9335c87c97b0106f626cd45797846ed09ab37a3dd32d471fe809e5f",
-  "notes": "Cập nhật hướng dẫn sử dụng: ảnh chụp mới, thêm phần Layout, vùng xuất, sửa chữ, chuyển hàng loạt, in nhiều trang",
-  "signature": "MEQCID/8VN91R8OikZsTvMnnmrnNu2+Jvb7Bl5yFscZZhmHnAiAScODCq92++ayResH7GvpoGstoDVVwBE27Y4HDsmmlTg=="
+  "version": "0.2.0.1",
+  "file": "CadConverter-Setup-0.2.0.1.exe",
+  "sha256": "59a0c69aa4b00ce27f4a3397335533fb4ba2b61561996f408e596f083d07db0f",
+  "notes": "Đánh số phiên bản mới 0.2.0.1. Lệnh Sao chép; Tab chọn đối tượng nằm dưới; giữ WIPEOUT; block ẩn theo layer ở Layout; nét đứt đúng tỷ lệ trên màn hình và PDF",
+  "signature": "MEYCIQCM0f3xwgHQgS0FYQGcxequHttu9KGdGn0s1itIV/Ze3gIhAMu3RBipd9O9WmWXUQk7PQfue+V89uU0dnsCgpaY6+WL"
 }
