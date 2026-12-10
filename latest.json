@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0.2",
-  "file": "CadConverter-Setup-0.2.0.2.exe",
-  "sha256": "8dc73273776a5029bcec32edf7d9136bf4acd48f27879dadf03ec8fca5d76aa2",
-  "notes": "Ô \"Hiện khung Wipeout\" (tab Xem): bật/tắt đường bao Wipeout trên màn hình, khi in PDF và khi xuất JWW/DWG/DXF",
-  "signature": "MEUCIFBJxbTgTeZ0GFGoNbPgA8lRbhPNlFxwxAhFxC9lobIaAiEA96W5Sd519Bgo95EcN0yeGkk+pMpMzn+QsZlK4w2V2yY="
+  "version": "0.2.0.3",
+  "file": "CadConverter-Setup-0.2.0.3.exe",
+  "sha256": "041d0c2634d4a5a451384da42e338c9bc940ec2882be9f5496f7519557244f42",
+  "notes": "In PDF: hatch/solid màu true color trắng (255,255,255) in trắng như AutoCAD, che nét bên dưới (block cửa sổ không còn thành khối đen)",
+  "signature": "MEUCIA/IipuqrCZWYTl52lu69yZSnxyigTubc0M61TPNmSNoAiEArph5cX3dr2C+4SuyUPMKeAPjfWxE+idlVOBc0lP7yys="
 }
