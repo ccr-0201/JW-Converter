@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0.7",
-  "file": "CadConverter-Setup-0.2.0.7.exe",
-  "sha256": "4b101be8803f035a03c0d294ee5bca9ee70015c629baf98dd508dc158a3269f3",
-  "notes": "Ribbon sắp xếp theo AutoCAD (Trang chủ: Sửa, Chú thích, Layer; Chú thích; Xem; Quản lý; Xuất); khung Wipeout mặc định tắt",
-  "signature": "MEQCIBv9kFrNBFDy1UwWFk5JJ6GH2G/FJxVgdzaKYvHvSC8dAiA0ap9yQi18SQNawKKQAY75f+klU1VWt1WrYchTP656SQ=="
+  "version": "0.2.0.8",
+  "file": "CadConverter-Setup-0.2.0.8.exe",
+  "sha256": "c4b8a1a3c1654b8d7d815fc119771f17c5cab66ec94d362024892a21cd21dee6",
+  "notes": "Lệnh vẽ, sửa, chữ ở tab Trang chủ (Đường thẳng, Polyline, Đường tròn, Cung, Hình chữ nhật, Elip; Di chuyển, Sao chép, Kéo giãn, Xoay, Đối xứng, Xóa, Cắt/Kéo dài, Bo góc/Vát góc/Nối cong, Offset; Mtext, Text, Dtext)",
+  "signature": "MEQCIAWMNr6nzn616t8eSVtoT8nOCxGg3ZTmsRxaxnbAKOMzAiBiiRHZzku9CUUxX5bzd/MbQLKESww49FHpWgdvn4wgqQ=="
 }
